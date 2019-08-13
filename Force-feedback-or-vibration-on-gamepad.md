@@ -11,6 +11,13 @@ https://lazyfoo.net/tutorials/SDL/20_force_feedback/index.php
 「SDL2 wiki   Force Feedback Support」
 https://wiki.libsdl.org/CategoryForceFeedback
 
+「Game Controller API in SDL2」
+http://5pmcasual.com/post/sdl2-game-controllers/
+
+「SDL2 Gamepad Tool」Macで動いた。
+http://www.generalarcade.com/gamepadtool/
+https://github.com/gabomdq/SDL_GameControllerDB
+
 
 
 ### 「The Linux Kernel    Force feedback for Linux」
